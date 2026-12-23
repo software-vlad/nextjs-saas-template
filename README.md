@@ -57,9 +57,8 @@ This template uses mock authentication and ships with zero required environment 
 
 | Variable | Description | Required | Default |
 | --- | --- | --- | --- |
-| — | — | — | — |
 
-If you wire up a real auth provider later, add keys here and copy `.env.example` to `.env.local` when present.
+When you wire up a real auth provider later, add its keys here and copy `.env.example` to `.env.local`.
 
 ## Deployment (Vercel)
 
